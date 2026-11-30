@@ -1,7 +1,5 @@
 # MCP Safety Board
 
-> No install needed: [the live MCP server grades](https://aireviewready.in/mcp/).
-
 Grades of popular open-source MCP servers, A to F, on safety hygiene: whether tools carry safety labels (`readOnlyHint`, `destructiveHint`, …), whether install instructions pin a version, and whether committed config is risky.
 
 **Board:** https://mcp-safety-board.pages.dev
